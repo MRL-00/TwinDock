@@ -1,0 +1,7 @@
+# TwinDock artwork
+
+[TwinDock.png](TwinDock.png) is the transparent master used to build the macOS icon. It was generated with the built-in OpenAI image generation tool. The artwork is included under the project's [MIT license](../LICENSE).
+
+## Generation prompt
+
+Use case: logo-brand. A single premium native macOS app icon for TwinDock, a utility that puts a Dock on two screens. Square 1:1 PNG with real transparent alpha outside the rounded-square icon. A gorgeous midnight ink-blue softly rounded squircle base, centered with about 10% transparent padding all around. A bold unique emblem centered on it: two parallel floating translucent glass Dock trays one above the other, the top one offset just a little to the left and the lower one a little to the right. Each tray is a thick horizontal rounded pill containing exactly three evenly spaced, softly rounded luminous square keycaps, like identical little macOS docks. Both rows repeat the same jewel colors left to right: vivid sky cyan, glowing white, warm persimmon orange. Near front-on view with just a touch of depth, crisp polished frosted glass and subtle edge highlights, a deep blue reflected pool of light, soft contact shadows, simple graphic silhouette. Super legible at small sizes. Give the emblem maximum presence. Carefully art-directed, playful, minimal and dimensional. No letters, no text, no screens or stands, no watermark, no border outside the tile, no scene, no additional glyphs.
